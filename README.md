@@ -27,22 +27,6 @@ We re-implement those guidelines and check how closely the published results can
 Key settings follow the paper: at least 5 layers, a latent size of 15–20 % of the input, StandardScaler,
 Adam and MSE loss, with training on normal samples only.
 
-## Files
-
-| File | Content |
-|---|---|
-| `AE_AD_report.ipynb` | Main report: introduction, method, full code, results, discussion |
-| `AE_Anomaly_Detection_Image_and_Tabular_Combined.ipynb` | Combined image + tabular pipeline, with a leakage-free "clean" protocol |
-| `Image_Data.ipynb` | Original image experiments (CAE) |
-| `AE_VAE_Full_8_Datasets_Methodology_Reimplementation (1).ipynb` | Original tabular experiments (AE vs. VAE) |
-| `Autoencoder_Presentation_Updated.pdf` | Project presentation |
-| `vikas.pdf` | The reference paper |
-
-## How to run
-
-Open `AE_AD_report.ipynb` and choose **Kernel → Restart & Run All**. The notebook installs missing packages
-and downloads the datasets, so it needs internet access. For a quick smoke test, set `QUICK = True` in Section 4.
-
 ## Authors
 
 Walaa Alsulaimani, Ekram Feras. Deep Learning course, supervised by Dr. Majdi.
